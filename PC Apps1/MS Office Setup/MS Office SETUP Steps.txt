@@ -1,0 +1,6 @@
+1. In setup folder Open power shell by Pressing "Shift + Mouse right click
+
+2. Paste this =  .\setup.exe /configure .\configuration-Office2021Enterprise.xml
+
+
+***SETUP video link :  https://youtu.be/sclyPf6TYkk?si=zNHwd5qev5FbGB7O
